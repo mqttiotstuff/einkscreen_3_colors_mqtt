@@ -1,5 +1,8 @@
 # 4.2" e-ink display server over MQTT
 
+> [!WARNING]
+> **Work in progress: this project is not finished.** The program has been tested on a computer, but not yet on the real board and screen. The touch buttons are not programmed yet, and the cases have never been printed. See the [status of each function](FUNCTIONS.md) and the [next steps](#next-steps).
+
 A 4.2" black, white and red e-paper screen driven by an ESP32-S3. The device has no pages of its own: any program on the network sends drawing commands over MQTT, and the device draws them and refreshes the panel. Four touch buttons are planned. The program is written in MicroPython.
 
 The drawing protocol is the one of [mqtt-agent-epaper4](https://github.com/mqttiotstuff/mqtt-agent-epaper4), so that the existing agents can drive this screen.
