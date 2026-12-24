@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" font-family="DejaVu Sans, Arial, sans-serif" fill="none">
+<rect width="760" height="420" fill="#fff"/>
+<text x="380.0" y="28.0" text-anchor="middle" font-size="18" font-weight="bold" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round">Cut through touch button 1, front on the left, in mm</text>
+<text x="380.0" y="28.0" text-anchor="middle" font-size="18" font-weight="bold" fill="#22272e">Cut through touch button 1, front on the left, in mm</text>
+<clipPath id="c"><rect x="0" y="0" width="760" height="377"/></clipPath><g clip-path="url(#c)">
+<path d="M150.0 131.0L161.0 120.0L232.5 120.0L232.5 135.4L250.1 135.4L250.1 146.4L176.4 146.4L176.4 254.2L169.9 254.2L150.0 234.3zM150.0 989.1L169.9 969.2L176.4 969.2L176.4 1156.2L250.1 1156.2L250.1 1167.2L232.5 1167.2L232.5 1182.6L161.0 1182.6L150.0 1171.6z" fill="#e9e4d6" fill-rule="evenodd" stroke="#22272e" stroke-width="1"/>
+<path d="M232.5 120.0L338.1 120.0L338.1 124.3L351.3 124.3L351.3 120.0L445.9 120.0L445.9 124.3L459.1 124.3L459.1 120.0L558.1 120.0L569.1 131.0L569.1 1171.6L558.1 1182.6L232.5 1182.6L232.5 1169.4L253.4 1169.4L253.4 1156.2L542.7 1156.2L542.7 850.7L317.2 850.7L317.2 824.3L542.7 824.3L542.7 634.5L317.2 634.5L317.2 608.1L542.7 608.1L542.7 146.4L461.3 146.4L461.3 135.4L335.9 135.4L335.9 146.4L253.4 146.4L253.4 133.2L232.5 133.2z" fill="#b9c9de" fill-rule="evenodd" stroke="#22272e" stroke-width="1"/>
+<path d="M178.1 261.9L178.6 261.9L178.6 227.8L194.0 227.8L194.0 157.4L211.6 157.4L211.6 1145.2L194.0 1145.2L194.0 1074.8L178.6 1074.8L178.6 961.5L178.1 961.5z" fill="#7fa3e0" fill-rule="evenodd" stroke="#22272e" stroke-width="1"/>
+<path d="M338.1 135.6L459.1 135.6L459.1 148.8L448.1 148.8L448.1 165.3L349.1 165.3L349.1 148.8L338.1 148.8z" fill="#e58a8a" fill-rule="evenodd" stroke="#22272e" stroke-width="1"/>
+</g>
+<path d="M139.0 377.4L580.1 377.4" stroke="#888" stroke-width="1.2" stroke-dasharray="10 5"/>
+<path d="M335.9 147.4L335.9 241.4" stroke="#2c5d9b" stroke-width="0.7"/>
+<path d="M461.3 147.4L461.3 241.4" stroke="#2c5d9b" stroke-width="0.7"/>
+<path d="M335.9 235.4L461.3 235.4" stroke="#2c5d9b" stroke-width="1.2"/>
+<path d="M335.9 235.4l8.0 -3.0l0.0 6.0z" fill="#2c5d9b"/>
+<path d="M461.3 235.4l-8.0 3.0l0.0 -6.0z" fill="#2c5d9b"/>
+<rect x="376.4" y="227.4" width="44.4" height="17" fill="#fff"/>
+<text x="398.6" y="240.4" text-anchor="middle" font-size="14" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round">11.4</text>
+<text x="398.6" y="240.4" text-anchor="middle" font-size="14" fill="#2c5d9b">11.4</text>
+<path d="M150.0 120.0L150.0 88.0" stroke="#2c5d9b" stroke-width="0.7"/>
+<path d="M398.6 120.0L398.6 88.0" stroke="#2c5d9b" stroke-width="0.7"/>
+<path d="M150.0 94.0L398.6 94.0" stroke="#2c5d9b" stroke-width="1.2"/>
+<path d="M150.0 94.0l8.0 -3.0l0.0 6.0z" fill="#2c5d9b"/>
+<path d="M398.6 94.0l-8.0 3.0l0.0 -6.0z" fill="#2c5d9b"/>
+<rect x="252.1" y="86.0" width="44.4" height="17" fill="#fff"/>
+<text x="274.3" y="99.0" text-anchor="middle" font-size="14" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round">22.6</text>
+<text x="274.3" y="99.0" text-anchor="middle" font-size="14" fill="#2c5d9b">22.6</text>
+<path d="M459.1 120.0L609.1 120.0" stroke="#2c5d9b" stroke-width="0.7"/>
+<path d="M459.1 135.4L609.1 135.4" stroke="#2c5d9b" stroke-width="0.7"/>
+<path d="M603.1 120.0L603.1 135.4" stroke="#2c5d9b" stroke-width="1.2"/>
+<path d="M603.1 120.0l-3.0 8.0l6.0 0.0z" fill="#2c5d9b"/>
+<path d="M603.1 135.4l3.0 -8.0l-6.0 0.0z" fill="#2c5d9b"/>
+<text x="613.1" y="132.7" text-anchor="start" font-size="14" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round">1.4</text>
+<text x="613.1" y="132.7" text-anchor="start" font-size="14" fill="#2c5d9b">1.4</text>
+<path d="M569.1 120.0L659.1 120.0" stroke="#2c5d9b" stroke-width="0.7"/>
+<path d="M569.1 146.4L659.1 146.4" stroke="#2c5d9b" stroke-width="0.7"/>
+<path d="M653.1 120.0L653.1 146.4" stroke="#2c5d9b" stroke-width="1.2"/>
+<path d="M653.1 120.0l-3.0 8.0l6.0 0.0z" fill="#2c5d9b"/>
+<path d="M653.1 146.4l3.0 -8.0l-6.0 0.0z" fill="#2c5d9b"/>
+<text x="663.1" y="138.2" text-anchor="start" font-size="14" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round">2.4</text>
+<text x="663.1" y="138.2" text-anchor="start" font-size="14" fill="#2c5d9b">2.4</text>
+<path d="M420.6 142.0L492.1 249.8" stroke="#666" stroke-width="0.9"/>
+<circle cx="420.6" cy="142.0" r="2.0" fill="#666" stroke="#22272e" stroke-width="1.2"/>
+<text x="497.1" y="254.8" text-anchor="start" font-size="13" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round">TTP223, TOUCH face up</text>
+<text x="497.1" y="254.8" text-anchor="start" font-size="13" fill="#444">TTP223, TOUCH face up</text>
+<path d="M398.6 122.0L475.6 94.0" stroke="#666" stroke-width="0.9"/>
+<circle cx="398.6" cy="122.0" r="2.0" fill="#666" stroke="#22272e" stroke-width="1.2"/>
+<text x="480.6" y="99.0" text-anchor="start" font-size="13" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round">ring, where to press</text>
+<text x="480.6" y="99.0" text-anchor="start" font-size="13" fill="#444">ring, where to press</text>
+<path d="M202.8 311.4L265.5 311.4" stroke="#666" stroke-width="0.9"/>
+<circle cx="202.8" cy="311.4" r="2.0" fill="#666" stroke="#22272e" stroke-width="1.2"/>
+<text x="270.5" y="316.4" text-anchor="start" font-size="13" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round">screen module</text>
+<text x="270.5" y="316.4" text-anchor="start" font-size="13" fill="#444">screen module</text>
+<text x="380.0" y="405.0" text-anchor="middle" font-size="12" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round">Lower part of the case not drawn</text>
+<text x="380.0" y="405.0" text-anchor="middle" font-size="12" fill="#666">Lower part of the case not drawn</text>
+</svg>

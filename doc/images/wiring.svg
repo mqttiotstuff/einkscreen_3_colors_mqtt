@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 800" font-family="Helvetica, Arial, sans-serif" font-size="14">
+<title>Wiring of the screen module, the touch buttons and the YD-ESP32-23</title>
+<rect width="960" height="800" fill="#fff"/>
+<rect x="620" y="84" width="240" height="616" rx="6" fill="#f3f4f6" stroke="#444" stroke-width="1.5"/>
+<rect x="680" y="40" width="120" height="180" rx="3" fill="#e2e4e8" stroke="#444"/>
+<text x="740" y="62" text-anchor="middle" fill="#555" font-size="12">antenna</text>
+<text x="740" y="130" text-anchor="middle" fill="#222" font-weight="bold">ESP32-S3</text>
+<text x="740" y="150" text-anchor="middle" fill="#222" font-weight="bold">YD-ESP32-23</text>
+<text x="740" y="170" text-anchor="middle" fill="#555" font-size="12">seen from above</text>
+<rect x="660" y="684" width="56" height="28" rx="4" fill="#cfd3d8" stroke="#444"/>
+<text x="688" y="702" text-anchor="middle" fill="#222" font-size="12">USB</text>
+<rect x="764" y="684" width="56" height="28" rx="4" fill="#cfd3d8" stroke="#444"/>
+<text x="792" y="702" text-anchor="middle" fill="#222" font-size="12">COM</text>
+<path d="M792 712V752" stroke="#444" stroke-width="5" fill="none"/>
+<text x="740" y="772" text-anchor="middle" fill="#222">USB cable: computer or 5 V supply</text>
+<text x="650" y="34" text-anchor="middle" fill="#555" font-size="12">J1</text>
+<text x="830" y="34" text-anchor="middle" fill="#555" font-size="12">J2 (GND only)</text>
+<rect x="60" y="398" width="180" height="246" rx="6" fill="#dbe7f7" stroke="#24508a" stroke-width="1.5"/>
+<text x="140" y="520" text-anchor="middle" fill="#222" font-weight="bold">Screen</text>
+<text x="140" y="540" text-anchor="middle" fill="#222" font-weight="bold">module</text>
+<text x="140" y="562" text-anchor="middle" fill="#555" font-size="12">WeAct 4.2"</text>
+<text x="30" y="112" text-anchor="start" fill="#222" font-weight="bold">4 touch modules (TTP223)</text>
+<text x="230" y="425" text-anchor="end" fill="#222" font-size="13" font-weight="bold">BUSY</text>
+<text x="230" y="453" text-anchor="end" fill="#222" font-size="13" font-weight="bold">RES</text>
+<text x="230" y="481" text-anchor="end" fill="#222" font-size="13" font-weight="bold">D/C</text>
+<text x="230" y="509" text-anchor="end" fill="#222" font-size="13" font-weight="bold">CS</text>
+<text x="230" y="537" text-anchor="end" fill="#222" font-size="13" font-weight="bold">SCL</text>
+<text x="230" y="565" text-anchor="end" fill="#222" font-size="13" font-weight="bold">SDA</text>
+<text x="230" y="593" text-anchor="end" fill="#222" font-size="13" font-weight="bold">GND</text>
+<text x="230" y="621" text-anchor="end" fill="#222" font-size="13" font-weight="bold">VCC</text>
+<path d="M240 420H500V474H620" fill="none" stroke="#fff" stroke-width="7"/><path d="M240 420H500V474H620" fill="none" stroke="#7b3fa0" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M240 448H470V604H620" fill="none" stroke="#fff" stroke-width="7"/><path d="M240 448H470V604H620" fill="none" stroke="#8a8a8a" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M240 476H440V578H620" fill="none" stroke="#fff" stroke-width="7"/><path d="M240 476H440V578H620" fill="none" stroke="#1f8f3a" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M240 504H410V500H620" fill="none" stroke="#fff" stroke-width="7"/><path d="M240 504H410V500H620" fill="none" stroke="#e07b00" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M240 532H380V552H620" fill="none" stroke="#fff" stroke-width="7"/><path d="M240 532H380V552H620" fill="none" stroke="#c9a400" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M240 560H350V526H620" fill="none" stroke="#fff" stroke-width="7"/><path d="M240 560H350V526H620" fill="none" stroke="#1f5fd0" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M240 588H320V656H620" fill="none" stroke="#fff" stroke-width="7"/><path d="M240 588H320V656H620" fill="none" stroke="#111" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M240 616H290V110H620" fill="none" stroke="#fff" stroke-width="7"/><path d="M240 616H290V110H620" fill="none" stroke="#d0021b" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M180 188H620" fill="none" stroke="#fff" stroke-width="7"/><path d="M180 188H620" fill="none" stroke="#b5651d" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M180 214H620" fill="none" stroke="#fff" stroke-width="7"/><path d="M180 214H620" fill="none" stroke="#b5651d" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M180 240H620" fill="none" stroke="#fff" stroke-width="7"/><path d="M180 240H620" fill="none" stroke="#b5651d" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M180 266H620" fill="none" stroke="#fff" stroke-width="7"/><path d="M180 266H620" fill="none" stroke="#b5651d" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M44 193V728H890V656H860" fill="none" stroke="#fff" stroke-width="7"/><path d="M44 193V728H890V656H860" fill="none" stroke="#111" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M30 261V136H620" fill="none" stroke="#fff" stroke-width="7"/><path d="M30 261V136H620" fill="none" stroke="#d0021b" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M52 183H37" stroke="#fff" stroke-width="7"/><path d="M60 183H30" stroke="#d0021b" stroke-width="2.5"/>
+<path d="M60 193H44" stroke="#fff" stroke-width="5"/><path d="M60 193H44" stroke="#111" stroke-width="2.5"/>
+<circle cx="30" cy="183" r="3" fill="#d0021b"/><circle cx="44" cy="193" r="3" fill="#111"/>
+<path d="M52 209H37" stroke="#fff" stroke-width="7"/><path d="M60 209H30" stroke="#d0021b" stroke-width="2.5"/>
+<path d="M60 219H44" stroke="#fff" stroke-width="5"/><path d="M60 219H44" stroke="#111" stroke-width="2.5"/>
+<circle cx="30" cy="209" r="3" fill="#d0021b"/><circle cx="44" cy="219" r="3" fill="#111"/>
+<path d="M52 235H37" stroke="#fff" stroke-width="7"/><path d="M60 235H30" stroke="#d0021b" stroke-width="2.5"/>
+<path d="M60 245H44" stroke="#fff" stroke-width="5"/><path d="M60 245H44" stroke="#111" stroke-width="2.5"/>
+<circle cx="30" cy="235" r="3" fill="#d0021b"/><circle cx="44" cy="245" r="3" fill="#111"/>
+<path d="M52 261H37" stroke="#fff" stroke-width="7"/><path d="M60 261H30" stroke="#d0021b" stroke-width="2.5"/>
+<path d="M60 271H44" stroke="#fff" stroke-width="5"/><path d="M60 271H44" stroke="#111" stroke-width="2.5"/>
+<circle cx="30" cy="261" r="3" fill="#d0021b"/><circle cx="44" cy="271" r="3" fill="#111"/>
+<rect x="60" y="178" width="120" height="20" rx="4" fill="#f6c9c9" stroke="#a02020"/>
+<text x="120" y="193" text-anchor="middle" fill="#222" font-size="13">button 1</text>
+<text x="64" y="187" fill="#444" font-size="8">VCC</text><text x="64" y="196" fill="#444" font-size="8">GND</text><text x="176" y="192" text-anchor="end" fill="#444" font-size="9">I/O</text>
+<rect x="60" y="204" width="120" height="20" rx="4" fill="#f6c9c9" stroke="#a02020"/>
+<text x="120" y="219" text-anchor="middle" fill="#222" font-size="13">button 2</text>
+<text x="64" y="213" fill="#444" font-size="8">VCC</text><text x="64" y="222" fill="#444" font-size="8">GND</text><text x="176" y="218" text-anchor="end" fill="#444" font-size="9">I/O</text>
+<rect x="60" y="230" width="120" height="20" rx="4" fill="#f6c9c9" stroke="#a02020"/>
+<text x="120" y="245" text-anchor="middle" fill="#222" font-size="13">button 3</text>
+<text x="64" y="239" fill="#444" font-size="8">VCC</text><text x="64" y="248" fill="#444" font-size="8">GND</text><text x="176" y="244" text-anchor="end" fill="#444" font-size="9">I/O</text>
+<rect x="60" y="256" width="120" height="20" rx="4" fill="#f6c9c9" stroke="#a02020"/>
+<text x="120" y="271" text-anchor="middle" fill="#222" font-size="13">button 4</text>
+<text x="64" y="265" fill="#444" font-size="8">VCC</text><text x="64" y="274" fill="#444" font-size="8">GND</text><text x="176" y="270" text-anchor="end" fill="#444" font-size="9">I/O</text>
+<circle cx="620" cy="110" r="5" fill="#222" stroke="#444"/>
+<text x="632" y="115" text-anchor="start" fill="#222" font-size="13" font-weight="bold">3V3</text>
+<circle cx="620" cy="136" r="5" fill="#222" stroke="#444"/>
+<text x="632" y="141" text-anchor="start" fill="#222" font-size="13" font-weight="bold">3V3</text>
+<circle cx="620" cy="162" r="5" fill="#fff" stroke="#444"/>
+<text x="632" y="167" text-anchor="start" fill="#999" font-size="13">RST</text>
+<circle cx="620" cy="188" r="5" fill="#222" stroke="#444"/>
+<text x="632" y="193" text-anchor="start" fill="#222" font-size="13" font-weight="bold">4</text>
+<circle cx="620" cy="214" r="5" fill="#222" stroke="#444"/>
+<text x="632" y="219" text-anchor="start" fill="#222" font-size="13" font-weight="bold">5</text>
+<circle cx="620" cy="240" r="5" fill="#222" stroke="#444"/>
+<text x="632" y="245" text-anchor="start" fill="#222" font-size="13" font-weight="bold">6</text>
+<circle cx="620" cy="266" r="5" fill="#222" stroke="#444"/>
+<text x="632" y="271" text-anchor="start" fill="#222" font-size="13" font-weight="bold">7</text>
+<circle cx="620" cy="292" r="5" fill="#fff" stroke="#444"/>
+<text x="632" y="297" text-anchor="start" fill="#999" font-size="13">15</text>
+<circle cx="620" cy="318" r="5" fill="#fff" stroke="#444"/>
+<text x="632" y="323" text-anchor="start" fill="#999" font-size="13">16</text>
+<circle cx="620" cy="344" r="5" fill="#fff" stroke="#444"/>
+<text x="632" y="349" text-anchor="start" fill="#999" font-size="13">17</text>
+<circle cx="620" cy="370" r="5" fill="#fff" stroke="#444"/>
+<text x="632" y="375" text-anchor="start" fill="#999" font-size="13">18</text>
+<circle cx="620" cy="396" r="5" fill="#fff" stroke="#444"/>
+<text x="632" y="401" text-anchor="start" fill="#999" font-size="13">8</text>
+<circle cx="620" cy="422" r="5" fill="#fff" stroke="#444"/>
+<text x="632" y="427" text-anchor="start" fill="#999" font-size="13">3</text>
+<circle cx="620" cy="448" r="5" fill="#fff" stroke="#444"/>
+<text x="632" y="453" text-anchor="start" fill="#999" font-size="13">46</text>
+<circle cx="620" cy="474" r="5" fill="#222" stroke="#444"/>
+<text x="632" y="479" text-anchor="start" fill="#222" font-size="13" font-weight="bold">9</text>
+<circle cx="620" cy="500" r="5" fill="#222" stroke="#444"/>
+<text x="632" y="505" text-anchor="start" fill="#222" font-size="13" font-weight="bold">10</text>
+<circle cx="620" cy="526" r="5" fill="#222" stroke="#444"/>
+<text x="632" y="531" text-anchor="start" fill="#222" font-size="13" font-weight="bold">11</text>
+<circle cx="620" cy="552" r="5" fill="#222" stroke="#444"/>
+<text x="632" y="557" text-anchor="start" fill="#222" font-size="13" font-weight="bold">12</text>
+<circle cx="620" cy="578" r="5" fill="#222" stroke="#444"/>
+<text x="632" y="583" text-anchor="start" fill="#222" font-size="13" font-weight="bold">13</text>
+<circle cx="620" cy="604" r="5" fill="#222" stroke="#444"/>
+<text x="632" y="609" text-anchor="start" fill="#222" font-size="13" font-weight="bold">14</text>
+<circle cx="620" cy="630" r="5" fill="#fff" stroke="#444"/>
+<text x="632" y="635" text-anchor="start" fill="#c00" font-size="13" font-weight="bold">5Vin  do not use</text>
+<circle cx="620" cy="656" r="5" fill="#222" stroke="#444"/>
+<text x="632" y="661" text-anchor="start" fill="#222" font-size="13" font-weight="bold">GND</text>
+<circle cx="860" cy="110" r="5" fill="#fff" stroke="#999"/>
+<text x="848" y="115" text-anchor="end" fill="#999" font-size="13">GND</text>
+<circle cx="860" cy="136" r="5" fill="#fff" stroke="#999"/>
+<text x="848" y="141" text-anchor="end" fill="#999" font-size="13">TX</text>
+<circle cx="860" cy="162" r="5" fill="#fff" stroke="#999"/>
+<text x="848" y="167" text-anchor="end" fill="#999" font-size="13">RX</text>
+<circle cx="860" cy="188" r="5" fill="#fff" stroke="#999"/>
+<text x="848" y="193" text-anchor="end" fill="#999" font-size="13">1</text>
+<circle cx="860" cy="214" r="5" fill="#fff" stroke="#999"/>
+<text x="848" y="219" text-anchor="end" fill="#999" font-size="13">2</text>
+<circle cx="860" cy="240" r="5" fill="#fff" stroke="#999"/>
+<text x="848" y="245" text-anchor="end" fill="#999" font-size="13">42</text>
+<circle cx="860" cy="266" r="5" fill="#fff" stroke="#999"/>
+<text x="848" y="271" text-anchor="end" fill="#999" font-size="13">41</text>
+<circle cx="860" cy="292" r="5" fill="#fff" stroke="#999"/>
+<text x="848" y="297" text-anchor="end" fill="#999" font-size="13">40</text>
+<circle cx="860" cy="318" r="5" fill="#fff" stroke="#999"/>
+<text x="848" y="323" text-anchor="end" fill="#999" font-size="13">39</text>
+<circle cx="860" cy="344" r="5" fill="#fff" stroke="#999"/>
+<text x="848" y="349" text-anchor="end" fill="#999" font-size="13">38</text>
+<circle cx="860" cy="370" r="5" fill="#fff" stroke="#999"/>
+<text x="848" y="375" text-anchor="end" fill="#999" font-size="13">37</text>
+<circle cx="860" cy="396" r="5" fill="#fff" stroke="#999"/>
+<text x="848" y="401" text-anchor="end" fill="#999" font-size="13">36</text>
+<circle cx="860" cy="422" r="5" fill="#fff" stroke="#999"/>
+<text x="848" y="427" text-anchor="end" fill="#999" font-size="13">35</text>
+<circle cx="860" cy="448" r="5" fill="#fff" stroke="#999"/>
+<text x="848" y="453" text-anchor="end" fill="#999" font-size="13">0</text>
+<circle cx="860" cy="474" r="5" fill="#fff" stroke="#999"/>
+<text x="848" y="479" text-anchor="end" fill="#999" font-size="13">45</text>
+<circle cx="860" cy="500" r="5" fill="#fff" stroke="#999"/>
+<text x="848" y="505" text-anchor="end" fill="#999" font-size="13">48</text>
+<circle cx="860" cy="526" r="5" fill="#fff" stroke="#999"/>
+<text x="848" y="531" text-anchor="end" fill="#999" font-size="13">47</text>
+<circle cx="860" cy="552" r="5" fill="#fff" stroke="#999"/>
+<text x="848" y="557" text-anchor="end" fill="#999" font-size="13">21</text>
+<circle cx="860" cy="578" r="5" fill="#fff" stroke="#999"/>
+<text x="848" y="583" text-anchor="end" fill="#999" font-size="13">20</text>
+<circle cx="860" cy="604" r="5" fill="#fff" stroke="#999"/>
+<text x="848" y="609" text-anchor="end" fill="#999" font-size="13">19</text>
+<circle cx="860" cy="630" r="5" fill="#fff" stroke="#999"/>
+<text x="848" y="635" text-anchor="end" fill="#999" font-size="13">GND</text>
+<circle cx="860" cy="656" r="5" fill="#222" stroke="#444"/>
+<text x="848" y="661" text-anchor="end" fill="#222" font-size="13" font-weight="bold">GND</text>
+<circle cx="240" cy="420" r="5" fill="#24508a"/>
+<circle cx="240" cy="448" r="5" fill="#24508a"/>
+<circle cx="240" cy="476" r="5" fill="#24508a"/>
+<circle cx="240" cy="504" r="5" fill="#24508a"/>
+<circle cx="240" cy="532" r="5" fill="#24508a"/>
+<circle cx="240" cy="560" r="5" fill="#24508a"/>
+<circle cx="240" cy="588" r="5" fill="#24508a"/>
+<circle cx="240" cy="616" r="5" fill="#24508a"/>
+<text x="510" y="102" text-anchor="end" fill="#d0021b" font-size="12">3.3 V</text>
+</svg>

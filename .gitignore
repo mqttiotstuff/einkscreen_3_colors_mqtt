@@ -1,0 +1,6 @@
+# Python
+__pycache__/
+.venv/
+
+# Left by an interrupted "make check"
+check_tmp.stl

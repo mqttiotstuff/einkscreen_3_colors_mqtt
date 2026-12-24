@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 733.0" width="850" height="733.0" font-family="DejaVu Sans, Arial, sans-serif" fill="none">
+<rect width="850" height="733.0" fill="#fff"/>
+<text x="425.0" y="28.0" text-anchor="middle" font-size="19" font-weight="bold" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round">Front view, in mm</text>
+<text x="425.0" y="28.0" text-anchor="middle" font-size="19" font-weight="bold" fill="#22272e">Front view, in mm</text>
+<rect x="130.0" y="125.0" width="583.0" height="483.0" rx="20" fill="#e9e4d6" stroke="#22272e" stroke-width="1.5"/>
+<rect x="206.0" y="186.0" width="431.0" height="325.0" rx="0" fill="#fff" stroke="#22272e" stroke-width="1.5"/>
+<text x="421.5" y="340.5" text-anchor="middle" font-size="16" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round">window</text>
+<text x="421.5" y="340.5" text-anchor="middle" font-size="16" fill="#22272e">window</text>
+<text x="421.5" y="364.5" text-anchor="middle" font-size="13" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round">picture 84.8 × 63.6, 400 × 300 pixels</text>
+<text x="421.5" y="364.5" text-anchor="middle" font-size="13" fill="#666">picture 84.8 × 63.6, 400 × 300 pixels</text>
+<circle cx="163.0" cy="158.0" r="7.5" fill="none" stroke="#22272e" stroke-width="1.2" stroke-dasharray="4 3"/>
+<circle cx="163.0" cy="575.0" r="7.5" fill="none" stroke="#22272e" stroke-width="1.2" stroke-dasharray="4 3"/>
+<circle cx="680.0" cy="158.0" r="7.5" fill="none" stroke="#22272e" stroke-width="1.2" stroke-dasharray="4 3"/>
+<circle cx="680.0" cy="575.0" r="7.5" fill="none" stroke="#22272e" stroke-width="1.2" stroke-dasharray="4 3"/>
+<circle cx="206.0" cy="156.0" r="6.2" fill="none" stroke="#22272e" stroke-width="1.2" stroke-dasharray="4 3"/>
+<circle cx="206.0" cy="577.0" r="6.2" fill="none" stroke="#22272e" stroke-width="1.2" stroke-dasharray="4 3"/>
+<circle cx="637.0" cy="156.0" r="6.2" fill="none" stroke="#22272e" stroke-width="1.2" stroke-dasharray="4 3"/>
+<circle cx="637.0" cy="577.0" r="6.2" fill="none" stroke="#22272e" stroke-width="1.2" stroke-dasharray="4 3"/>
+<path d="M253.5 113.0L253.5 133.0" stroke="#2c5d9b" stroke-width="2"/>
+<text x="253.5" y="77.0" text-anchor="middle" font-size="13" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round">button 1</text>
+<text x="253.5" y="77.0" text-anchor="middle" font-size="13" fill="#22272e">button 1</text>
+<path d="M365.5 113.0L365.5 133.0" stroke="#2c5d9b" stroke-width="2"/>
+<text x="365.5" y="77.0" text-anchor="middle" font-size="13" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round">button 2</text>
+<text x="365.5" y="77.0" text-anchor="middle" font-size="13" fill="#22272e">button 2</text>
+<path d="M477.5 113.0L477.5 133.0" stroke="#2c5d9b" stroke-width="2"/>
+<text x="477.5" y="77.0" text-anchor="middle" font-size="13" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round">button 3</text>
+<text x="477.5" y="77.0" text-anchor="middle" font-size="13" fill="#22272e">button 3</text>
+<path d="M589.5 113.0L589.5 133.0" stroke="#2c5d9b" stroke-width="2"/>
+<text x="589.5" y="77.0" text-anchor="middle" font-size="13" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round">button 4</text>
+<text x="589.5" y="77.0" text-anchor="middle" font-size="13" fill="#22272e">button 4</text>
+<path d="M130.0 125.0L130.0 93.0" stroke="#2c5d9b" stroke-width="0.7"/>
+<path d="M253.5 125.0L253.5 93.0" stroke="#2c5d9b" stroke-width="0.7"/>
+<path d="M130.0 99.0L253.5 99.0" stroke="#2c5d9b" stroke-width="1.2"/>
+<path d="M130.0 99.0l8.0 -3.0l0.0 6.0z" fill="#2c5d9b"/>
+<path d="M253.5 99.0l-8.0 3.0l0.0 -6.0z" fill="#2c5d9b"/>
+<rect x="169.6" y="91.0" width="44.4" height="17" fill="#fff"/>
+<text x="191.8" y="104.0" text-anchor="middle" font-size="14" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round">24.7</text>
+<text x="191.8" y="104.0" text-anchor="middle" font-size="14" fill="#2c5d9b">24.7</text>
+<path d="M253.5 125.0L253.5 93.0" stroke="#2c5d9b" stroke-width="0.7"/>
+<path d="M365.5 125.0L365.5 93.0" stroke="#2c5d9b" stroke-width="0.7"/>
+<path d="M253.5 99.0L365.5 99.0" stroke="#2c5d9b" stroke-width="1.2"/>
+<path d="M253.5 99.0l8.0 -3.0l0.0 6.0z" fill="#2c5d9b"/>
+<path d="M365.5 99.0l-8.0 3.0l0.0 -6.0z" fill="#2c5d9b"/>
+<rect x="287.3" y="91.0" width="44.4" height="17" fill="#fff"/>
+<text x="309.5" y="104.0" text-anchor="middle" font-size="14" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round">22.4</text>
+<text x="309.5" y="104.0" text-anchor="middle" font-size="14" fill="#2c5d9b">22.4</text>
+<path d="M365.5 125.0L365.5 93.0" stroke="#2c5d9b" stroke-width="0.7"/>
+<path d="M477.5 125.0L477.5 93.0" stroke="#2c5d9b" stroke-width="0.7"/>
+<path d="M365.5 99.0L477.5 99.0" stroke="#2c5d9b" stroke-width="1.2"/>
+<path d="M365.5 99.0l8.0 -3.0l0.0 6.0z" fill="#2c5d9b"/>
+<path d="M477.5 99.0l-8.0 3.0l0.0 -6.0z" fill="#2c5d9b"/>
+<rect x="399.3" y="91.0" width="44.4" height="17" fill="#fff"/>
+<text x="421.5" y="104.0" text-anchor="middle" font-size="14" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round">22.4</text>
+<text x="421.5" y="104.0" text-anchor="middle" font-size="14" fill="#2c5d9b">22.4</text>
+<path d="M477.5 125.0L477.5 93.0" stroke="#2c5d9b" stroke-width="0.7"/>
+<path d="M589.5 125.0L589.5 93.0" stroke="#2c5d9b" stroke-width="0.7"/>
+<path d="M477.5 99.0L589.5 99.0" stroke="#2c5d9b" stroke-width="1.2"/>
+<path d="M477.5 99.0l8.0 -3.0l0.0 6.0z" fill="#2c5d9b"/>
+<path d="M589.5 99.0l-8.0 3.0l0.0 -6.0z" fill="#2c5d9b"/>
+<rect x="511.3" y="91.0" width="44.4" height="17" fill="#fff"/>
+<text x="533.5" y="104.0" text-anchor="middle" font-size="14" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round">22.4</text>
+<text x="533.5" y="104.0" text-anchor="middle" font-size="14" fill="#2c5d9b">22.4</text>
+<path d="M130.0 608.0L130.0 650.0" stroke="#2c5d9b" stroke-width="0.7"/>
+<path d="M206.0 608.0L206.0 650.0" stroke="#2c5d9b" stroke-width="0.7"/>
+<path d="M130.0 644.0L206.0 644.0" stroke="#2c5d9b" stroke-width="1.2"/>
+<path d="M130.0 644.0l8.0 -3.0l0.0 6.0z" fill="#2c5d9b"/>
+<path d="M206.0 644.0l-8.0 3.0l0.0 -6.0z" fill="#2c5d9b"/>
+<rect x="145.8" y="636.0" width="44.4" height="17" fill="#fff"/>
+<text x="168.0" y="649.0" text-anchor="middle" font-size="14" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round">15.2</text>
+<text x="168.0" y="649.0" text-anchor="middle" font-size="14" fill="#2c5d9b">15.2</text>
+<path d="M206.0 608.0L206.0 650.0" stroke="#2c5d9b" stroke-width="0.7"/>
+<path d="M637.0 608.0L637.0 650.0" stroke="#2c5d9b" stroke-width="0.7"/>
+<path d="M206.0 644.0L637.0 644.0" stroke="#2c5d9b" stroke-width="1.2"/>
+<path d="M206.0 644.0l8.0 -3.0l0.0 6.0z" fill="#2c5d9b"/>
+<path d="M637.0 644.0l-8.0 3.0l0.0 -6.0z" fill="#2c5d9b"/>
+<rect x="399.3" y="636.0" width="44.4" height="17" fill="#fff"/>
+<text x="421.5" y="649.0" text-anchor="middle" font-size="14" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round">86.2</text>
+<text x="421.5" y="649.0" text-anchor="middle" font-size="14" fill="#2c5d9b">86.2</text>
+<path d="M637.0 608.0L637.0 650.0" stroke="#2c5d9b" stroke-width="0.7"/>
+<path d="M713.0 608.0L713.0 650.0" stroke="#2c5d9b" stroke-width="0.7"/>
+<path d="M637.0 644.0L713.0 644.0" stroke="#2c5d9b" stroke-width="1.2"/>
+<path d="M637.0 644.0l8.0 -3.0l0.0 6.0z" fill="#2c5d9b"/>
+<path d="M713.0 644.0l-8.0 3.0l0.0 -6.0z" fill="#2c5d9b"/>
+<rect x="652.8" y="636.0" width="44.4" height="17" fill="#fff"/>
+<text x="675.0" y="649.0" text-anchor="middle" font-size="14" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round">15.2</text>
+<text x="675.0" y="649.0" text-anchor="middle" font-size="14" fill="#2c5d9b">15.2</text>
+<path d="M130.0 608.0L130.0 686.0" stroke="#2c5d9b" stroke-width="0.7"/>
+<path d="M713.0 608.0L713.0 686.0" stroke="#2c5d9b" stroke-width="0.7"/>
+<path d="M130.0 680.0L713.0 680.0" stroke="#2c5d9b" stroke-width="1.2"/>
+<path d="M130.0 680.0l8.0 -3.0l0.0 6.0z" fill="#2c5d9b"/>
+<path d="M713.0 680.0l-8.0 3.0l0.0 -6.0z" fill="#2c5d9b"/>
+<rect x="394.5" y="672.0" width="54.0" height="17" fill="#fff"/>
+<text x="421.5" y="685.0" text-anchor="middle" font-size="14" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round">116.6</text>
+<text x="421.5" y="685.0" text-anchor="middle" font-size="14" fill="#2c5d9b">116.6</text>
+<path d="M130.0 125.0L88.0 125.0" stroke="#2c5d9b" stroke-width="0.7"/>
+<path d="M130.0 186.0L88.0 186.0" stroke="#2c5d9b" stroke-width="0.7"/>
+<path d="M94.0 125.0L94.0 186.0" stroke="#2c5d9b" stroke-width="1.2"/>
+<path d="M94.0 125.0l-3.0 8.0l6.0 0.0z" fill="#2c5d9b"/>
+<path d="M94.0 186.0l3.0 -8.0l-6.0 0.0z" fill="#2c5d9b"/>
+<rect x="71.8" y="147.5" width="44.4" height="17" fill="#fff"/>
+<text x="94.0" y="160.5" text-anchor="middle" font-size="14" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round">12.2</text>
+<text x="94.0" y="160.5" text-anchor="middle" font-size="14" fill="#2c5d9b">12.2</text>
+<path d="M130.0 186.0L88.0 186.0" stroke="#2c5d9b" stroke-width="0.7"/>
+<path d="M130.0 511.0L88.0 511.0" stroke="#2c5d9b" stroke-width="0.7"/>
+<path d="M94.0 186.0L94.0 511.0" stroke="#2c5d9b" stroke-width="1.2"/>
+<path d="M94.0 186.0l-3.0 8.0l6.0 0.0z" fill="#2c5d9b"/>
+<path d="M94.0 511.0l3.0 -8.0l-6.0 0.0z" fill="#2c5d9b"/>
+<rect x="81.4" y="340.5" width="25.2" height="17" fill="#fff"/>
+<text x="94.0" y="353.5" text-anchor="middle" font-size="14" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round">65</text>
+<text x="94.0" y="353.5" text-anchor="middle" font-size="14" fill="#2c5d9b">65</text>
+<path d="M130.0 511.0L88.0 511.0" stroke="#2c5d9b" stroke-width="0.7"/>
+<path d="M130.0 608.0L88.0 608.0" stroke="#2c5d9b" stroke-width="0.7"/>
+<path d="M94.0 511.0L94.0 608.0" stroke="#2c5d9b" stroke-width="1.2"/>
+<path d="M94.0 511.0l-3.0 8.0l6.0 0.0z" fill="#2c5d9b"/>
+<path d="M94.0 608.0l3.0 -8.0l-6.0 0.0z" fill="#2c5d9b"/>
+<rect x="71.8" y="551.5" width="44.4" height="17" fill="#fff"/>
+<text x="94.0" y="564.5" text-anchor="middle" font-size="14" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round">19.4</text>
+<text x="94.0" y="564.5" text-anchor="middle" font-size="14" fill="#2c5d9b">19.4</text>
+<path d="M130.0 125.0L42.0 125.0" stroke="#2c5d9b" stroke-width="0.7"/>
+<path d="M130.0 608.0L42.0 608.0" stroke="#2c5d9b" stroke-width="0.7"/>
+<path d="M48.0 125.0L48.0 608.0" stroke="#2c5d9b" stroke-width="1.2"/>
+<path d="M48.0 125.0l-3.0 8.0l6.0 0.0z" fill="#2c5d9b"/>
+<path d="M48.0 608.0l3.0 -8.0l-6.0 0.0z" fill="#2c5d9b"/>
+<rect x="25.8" y="358.5" width="44.4" height="17" fill="#fff"/>
+<text x="48.0" y="371.5" text-anchor="middle" font-size="14" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round">96.6</text>
+<text x="48.0" y="371.5" text-anchor="middle" font-size="14" fill="#2c5d9b">96.6</text>
+<text x="425.0" y="718.0" text-anchor="middle" font-size="12" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round">Dashed, behind the front: M3 screws in the corners, pins of the screen module next to them</text>
+<text x="425.0" y="718.0" text-anchor="middle" font-size="12" fill="#666">Dashed, behind the front: M3 screws in the corners, pins of the screen module next to them</text>
+</svg>

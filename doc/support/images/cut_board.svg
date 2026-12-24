@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1130 500" width="1130" height="500" font-family="DejaVu Sans, Arial, sans-serif" fill="none">
+<rect width="1130" height="500" fill="#fff"/>
+<text x="565.0" y="28.0" text-anchor="middle" font-size="19" font-weight="bold" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round">Cut through a USB port of the ESP32 board, front at the top, in mm</text>
+<text x="565.0" y="28.0" text-anchor="middle" font-size="19" font-weight="bold" fill="#22272e">Cut through a USB port of the ESP32 board, front at the top, in mm</text>
+<path d="M190.0 162.5L206.8 162.5L206.8 126.8L217.3 126.8L217.3 181.4L269.8 181.4L269.8 126.8L296.4 126.8L296.4 122.7L283.7 110.0L197.0 110.0L190.0 117.0zM899.8 126.8L989.4 126.8L989.4 173.7L996.4 173.7L996.4 162.5L1006.2 162.5L1006.2 117.0L999.2 110.0L912.5 110.0L899.8 122.7z" fill="#e9e4d6" fill-rule="evenodd" stroke="#22272e" stroke-width="1"/>
+<path d="M190.0 369.7L197.0 376.7L999.2 376.7L1006.2 369.7L1006.2 162.5L997.8 162.5L997.8 175.8L989.4 175.8L989.4 359.9L672.2 359.9L672.2 184.2L665.2 184.2L650.5 194.0L650.5 198.2L659.6 198.2L659.6 349.4L649.1 359.9L649.1 359.9L641.8 359.9L641.8 208.0L616.0 208.0L616.0 359.9L427.8 359.9L427.8 216.4L413.8 216.4L413.8 359.9L290.8 359.9L290.8 216.4L276.8 216.4L276.8 359.9L206.8 359.9L206.8 225.5L190.0 225.5z" fill="#b9c9de" fill-rule="evenodd" stroke="#22272e" stroke-width="1"/>
+<path d="M276.8 149.2L919.4 149.2L919.4 138.0L916.6 138.0L916.6 128.2L894.9 128.2L894.9 127.8L301.3 127.8L301.3 128.2L279.6 128.2L279.6 138.0L276.8 138.0z" fill="#7fa3e0" fill-rule="evenodd" stroke="#22272e" stroke-width="1"/>
+<path d="M211.7 205.2L213.8 205.2L213.8 216.4L613.8 216.4L613.8 205.2L657.5 205.2L657.5 199.6L611.3 199.6L611.3 183.5L482.5 183.5L482.5 199.6L479.0 199.6L479.0 205.2L248.8 205.2L248.8 182.8L211.7 182.8z" fill="#8b8f96" fill-rule="evenodd" stroke="#22272e" stroke-width="1"/>
+<path d="M190.0 110.0L74.0 110.0" stroke="#2c5d9b" stroke-width="0.7"/>
+<path d="M190.0 376.7L74.0 376.7" stroke="#2c5d9b" stroke-width="0.7"/>
+<path d="M80.0 110.0L80.0 376.7" stroke="#2c5d9b" stroke-width="1.2"/>
+<path d="M80.0 110.0l-3.0 8.0l6.0 0.0z" fill="#2c5d9b"/>
+<path d="M80.0 376.7l3.0 -8.0l-6.0 0.0z" fill="#2c5d9b"/>
+<rect x="57.8" y="235.3" width="44.4" height="17" fill="#fff"/>
+<text x="80.0" y="248.3" text-anchor="middle" font-size="14" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round">38.1</text>
+<text x="80.0" y="248.3" text-anchor="middle" font-size="14" fill="#2c5d9b">38.1</text>
+<path d="M190.0 110.0L134.0 110.0" stroke="#2c5d9b" stroke-width="0.7"/>
+<path d="M190.0 162.5L134.0 162.5" stroke="#2c5d9b" stroke-width="0.7"/>
+<path d="M140.0 110.0L140.0 162.5" stroke="#2c5d9b" stroke-width="1.2"/>
+<path d="M140.0 110.0l-3.0 8.0l6.0 0.0z" fill="#2c5d9b"/>
+<path d="M140.0 162.5l3.0 -8.0l-6.0 0.0z" fill="#2c5d9b"/>
+<rect x="122.6" y="128.2" width="34.8" height="17" fill="#fff"/>
+<text x="140.0" y="141.2" text-anchor="middle" font-size="14" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round">7.5</text>
+<text x="140.0" y="141.2" text-anchor="middle" font-size="14" fill="#2c5d9b">7.5</text>
+<path d="M919.4 149.2L1052.2 149.2" stroke="#2c5d9b" stroke-width="0.7"/>
+<path d="M919.4 205.2L1052.2 205.2" stroke="#2c5d9b" stroke-width="0.7"/>
+<path d="M1046.2 149.2L1046.2 205.2" stroke="#2c5d9b" stroke-width="1.2"/>
+<path d="M1046.2 149.2l-3.0 8.0l6.0 0.0z" fill="#2c5d9b"/>
+<path d="M1046.2 205.2l3.0 -8.0l-6.0 0.0z" fill="#2c5d9b"/>
+<rect x="1038.4" y="169.2" width="15.6" height="17" fill="#fff"/>
+<text x="1046.2" y="182.2" text-anchor="middle" font-size="14" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round">8</text>
+<text x="1046.2" y="182.2" text-anchor="middle" font-size="14" fill="#2c5d9b">8</text>
+<path d="M613.8 216.4L1052.2 216.4" stroke="#2c5d9b" stroke-width="0.7"/>
+<path d="M613.8 359.9L1052.2 359.9" stroke="#2c5d9b" stroke-width="0.7"/>
+<path d="M1046.2 216.4L1046.2 359.9" stroke="#2c5d9b" stroke-width="1.2"/>
+<path d="M1046.2 216.4l-3.0 8.0l6.0 0.0z" fill="#2c5d9b"/>
+<path d="M1046.2 359.9l3.0 -8.0l-6.0 0.0z" fill="#2c5d9b"/>
+<rect x="1024.0" y="280.1" width="44.4" height="17" fill="#fff"/>
+<text x="1046.2" y="293.1" text-anchor="middle" font-size="14" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round">20.5</text>
+<text x="1046.2" y="293.1" text-anchor="middle" font-size="14" fill="#2c5d9b">20.5</text>
+<path d="M1006.2 359.9L1052.2 359.9" stroke="#2c5d9b" stroke-width="0.7"/>
+<path d="M1006.2 376.7L1052.2 376.7" stroke="#2c5d9b" stroke-width="0.7"/>
+<path d="M1046.2 359.9L1046.2 376.7" stroke="#2c5d9b" stroke-width="1.2"/>
+<path d="M1046.2 359.9l-3.0 8.0l6.0 0.0z" fill="#2c5d9b"/>
+<path d="M1046.2 376.7l3.0 -8.0l-6.0 0.0z" fill="#2c5d9b"/>
+<text x="1056.2" y="373.3" text-anchor="start" font-size="14" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round">2.4</text>
+<text x="1056.2" y="373.3" text-anchor="start" font-size="14" fill="#2c5d9b">2.4</text>
+<path d="M591.8 142.9L591.8 78.0" stroke="#666" stroke-width="0.9"/>
+<circle cx="591.8" cy="142.9" r="2.0" fill="#666" stroke="#22272e" stroke-width="1.2"/>
+<text x="591.8" y="72.0" text-anchor="middle" font-size="13" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round">screen</text>
+<text x="591.8" y="72.0" text-anchor="middle" font-size="13" fill="#444">screen</text>
+<path d="M234.8 194.0L262.8 278.0" stroke="#666" stroke-width="0.9"/>
+<circle cx="234.8" cy="194.0" r="2.0" fill="#666" stroke="#22272e" stroke-width="1.2"/>
+<text x="267.8" y="283.0" text-anchor="start" font-size="13" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round">USB port</text>
+<text x="267.8" y="283.0" text-anchor="start" font-size="13" fill="#444">USB port</text>
+<path d="M643.5 202.4L713.5 184.2" stroke="#666" stroke-width="0.9"/>
+<circle cx="643.5" cy="202.4" r="2.0" fill="#666" stroke="#22272e" stroke-width="1.2"/>
+<text x="718.5" y="189.2" text-anchor="start" font-size="13" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round">antenna</text>
+<text x="718.5" y="189.2" text-anchor="start" font-size="13" fill="#444">antenna</text>
+<path d="M667.3 278.0L720.5 278.0" stroke="#666" stroke-width="0.9"/>
+<circle cx="667.3" cy="278.0" r="2.0" fill="#666" stroke="#22272e" stroke-width="1.2"/>
+<text x="725.5" y="283.0" text-anchor="start" font-size="13" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round">clip</text>
+<text x="725.5" y="283.0" text-anchor="start" font-size="13" fill="#444">clip</text>
+<path d="M627.8 320.0L720.5 320.0" stroke="#666" stroke-width="0.9"/>
+<circle cx="627.8" cy="320.0" r="2.0" fill="#666" stroke="#22272e" stroke-width="1.2"/>
+<text x="725.5" y="325.0" text-anchor="start" font-size="13" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round">end stop</text>
+<text x="725.5" y="325.0" text-anchor="start" font-size="13" fill="#444">end stop</text>
+<path d="M290.8 210.8L360.8 250.0" stroke="#666" stroke-width="0.9"/>
+<circle cx="290.8" cy="210.8" r="2.0" fill="#666" stroke="#22272e" stroke-width="1.2"/>
+<text x="365.8" y="255.0" text-anchor="start" font-size="13" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round">ESP32 board</text>
+<text x="365.8" y="255.0" text-anchor="start" font-size="13" fill="#444">ESP32 board</text>
+<path d="M190.0 376.7L190.0 418.7" stroke="#2c5d9b" stroke-width="0.7"/>
+<path d="M213.8 376.7L213.8 418.7" stroke="#2c5d9b" stroke-width="0.7"/>
+<path d="M190.0 412.7L213.8 412.7" stroke="#2c5d9b" stroke-width="1.2"/>
+<path d="M190.0 412.7l8.0 -3.0l0.0 6.0z" fill="#2c5d9b"/>
+<path d="M213.8 412.7l-8.0 3.0l0.0 -6.0z" fill="#2c5d9b"/>
+<text x="201.9" y="432.7" text-anchor="middle" font-size="14" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round">3.4</text>
+<text x="201.9" y="432.7" text-anchor="middle" font-size="14" fill="#2c5d9b">3.4</text>
+<path d="M213.8 376.7L213.8 418.7" stroke="#2c5d9b" stroke-width="0.7"/>
+<path d="M613.8 376.7L613.8 418.7" stroke="#2c5d9b" stroke-width="0.7"/>
+<path d="M213.8 412.7L613.8 412.7" stroke="#2c5d9b" stroke-width="1.2"/>
+<path d="M213.8 412.7l8.0 -3.0l0.0 6.0z" fill="#2c5d9b"/>
+<path d="M613.8 412.7l-8.0 3.0l0.0 -6.0z" fill="#2c5d9b"/>
+<rect x="391.6" y="404.7" width="44.4" height="17" fill="#fff"/>
+<text x="413.8" y="417.7" text-anchor="middle" font-size="14" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round">57.2</text>
+<text x="413.8" y="417.7" text-anchor="middle" font-size="14" fill="#2c5d9b">57.2</text>
+<path d="M613.8 376.7L613.8 418.7" stroke="#2c5d9b" stroke-width="0.7"/>
+<path d="M657.5 376.7L657.5 418.7" stroke="#2c5d9b" stroke-width="0.7"/>
+<path d="M613.8 412.7L657.5 412.7" stroke="#2c5d9b" stroke-width="1.2"/>
+<path d="M613.8 412.7l8.0 -3.0l0.0 6.0z" fill="#2c5d9b"/>
+<path d="M657.5 412.7l-8.0 3.0l0.0 -6.0z" fill="#2c5d9b"/>
+<text x="635.7" y="432.7" text-anchor="middle" font-size="14" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round">6.2</text>
+<text x="635.7" y="432.7" text-anchor="middle" font-size="14" fill="#2c5d9b">6.2</text>
+<path d="M190.0 376.7L190.0 466.7" stroke="#2c5d9b" stroke-width="0.7"/>
+<path d="M1006.2 376.7L1006.2 466.7" stroke="#2c5d9b" stroke-width="0.7"/>
+<path d="M190.0 460.7L1006.2 460.7" stroke="#2c5d9b" stroke-width="1.2"/>
+<path d="M190.0 460.7l8.0 -3.0l0.0 6.0z" fill="#2c5d9b"/>
+<path d="M1006.2 460.7l-8.0 3.0l0.0 -6.0z" fill="#2c5d9b"/>
+<rect x="571.1" y="452.7" width="54.0" height="17" fill="#fff"/>
+<text x="598.1" y="465.7" text-anchor="middle" font-size="14" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round">116.6</text>
+<text x="598.1" y="465.7" text-anchor="middle" font-size="14" fill="#2c5d9b">116.6</text>
+</svg>
